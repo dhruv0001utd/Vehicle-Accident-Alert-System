@@ -24,5 +24,5 @@ The following diagram illustrates the hardware connections between the Arduino N
 
 - System overview: Added
 - Working principle: Added
-- Circuit diagram: Pending
-- Hardware photographs: Pending
+- Circuit diagram: Uploaded
+- Hardware photographs: Uploaded
