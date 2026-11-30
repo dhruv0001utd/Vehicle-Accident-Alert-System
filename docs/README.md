@@ -16,7 +16,9 @@ The Vehicle Accident Alert System is designed to detect potential vehicle accide
 
 ## Circuit Diagram
 
-The circuit diagram will be added to this folder.
+The following diagram illustrates the hardware connections between the Arduino Nano, ADXL335 accelerometer, GPS module, GSM module, buzzer, push button and power supply.
+
+![Vehicle Accident Alert System Circuit Diagram](circuit-diagram.png)
 
 ## Documentation Status
 
